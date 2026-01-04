@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="google-site-verification" content="9vbtdnn7-QkIX9M6nG23mWQ9ON1pQNC2X7tmdfxDZX4" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free percentage calculator - Calculate percentages, discounts, tips, and percentage changes instantly">
+    <meta name="keywords" content="percentage calculator, discount calculator, tip calculator, percentage increase, percentage decrease">
+    <title>Percentage Calculator - Free Online Tool</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-percentage"></i> Percentage Calculator</h1>
+            <p class="subtitle">Free online tool to calculate percentages instantly</p>
+        </header>
+
+        <div class="calculator-container">
+            <div class="tabs">
+                <button class="tab active" data-tab="percentage">Find Percentage</button>
+                <button class="tab" data-tab="number">Find Number</button>
+                <button class="tab" data-tab="change">Percentage Change</button>
+            </div>
+
+            <!-- Tab 1: Find Percentage -->
+            <div id="percentage" class="tab-content active">
+                <h2>What is <span class="x-value">X</span>% of <span class="y-value">Y</span>?</h2>
+                <div class="input-group">
+                    <label for="percent-value">What is</label>
+                    <input type="number" id="percent-value" placeholder="Enter percentage">
+                    <span class="input-label">% of</span>
+                    <input type="number" id="percent-of" placeholder="Enter number">
+                    <span class="input-label">?</span>
+                </div>
+                <button id="calculate-percent" class="calculate-btn">Calculate</button>
+                <div class="result-box">
+                    <h3>Result:</h3>
+                    <p id="percent-result">Enter values to calculate</p>
+                    <button id="copy-percent" class="copy-btn" disabled><i class="far fa-copy"></i> Copy Result</button>
+                </div>
+            </div>
+
+            <!-- Tab 2: Find Number -->
+            <div id="number" class="tab-content">
+                <h2><span class="x-value">X</span> is what percent of <span class="y-value">Y</span>?</h2>
+                <div class="input-group">
+                    <label for="num-is">Number</label>
+                    <input type="number" id="num-is" placeholder="Enter first number">
+                    <span class="input-label">is what percent of</span>
+                    <input type="number" id="num-of" placeholder="Enter second number">
+                    <span class="input-label">?</span>
+                </div>
+                <button id="calculate-number" class="calculate-btn">Calculate</button>
+                <div class="result-box">
+                    <h3>Result:</h3>
+                    <p id="number-result">Enter values to calculate</p>
+                    <button id="copy-number" class="copy-btn" disabled><i class="far fa-copy"></i> Copy Result</button>
+                </div>
+            </div>
+
+            <!-- Tab 3: Percentage Change -->
+            <div id="change" class="tab-content">
+                <h2>Percentage Change (Increase/Decrease)</h2>
+                <div class="input-group">
+                    <label for="old-value">From (Old Value)</label>
+                    <input type="number" id="old-value" placeholder="Enter old value">
+                    <span class="input-label">to</span>
+                    <label for="new-value">To (New Value)</label>
+                    <input type="number" id="new-value" placeholder="Enter new value">
+                </div>
+                <button id="calculate-change" class="calculate-btn">Calculate Change</button>
+                <div class="result-box">
+                    <h3>Result:</h3>
+                    <p id="change-result">Enter values to calculate</p>
+                    <button id="copy-change" class="copy-btn" disabled><i class="far fa-copy"></i> Copy Result</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="keyboard-shortcuts">
+            <h3><i class="fas fa-keyboard"></i> Keyboard Shortcuts</h3>
+            <ul>
+                <li><kbd>Tab</kbd> - Move to next field</li>
+                <li><kbd>Shift + Tab</kbd> - Move to previous field</li>
+                <li><kbd>Enter</kbd> - Calculate</li>
+                <li><kbd>1, 2, 3</kbd> - Switch between calculator tabs</li>
+            </ul>
+        </section>
+
+        <section class="faq">
+            <h2><i class="far fa-question-circle"></i> Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <h3>What is a percentage?</h3>
+                <p>A percentage is a way of expressing a number as a fraction of 100. It's denoted with the "%" symbol. For example, 25% means 25 out of 100.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How do you calculate a percentage?</h3>
+                <p>Divide the part by the whole and multiply by 100. Formula: (Part/Whole) × 100 = Percentage.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How to calculate percentage increase?</h3>
+                <p>Percentage increase = [(New Value - Old Value)/Old Value] × 100.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How to calculate percentage decrease?</h3>
+                <p>Percentage decrease = [(Old Value - New Value)/Old Value] × 100.</p>
+            </div>
+        </section>
+
+        <footer>
+            <p>Percentage Calculator &copy; <span id="current-year">2023</span> - Free Online Tool</p>
+            <p class="footer-links">
+                <a href="#" onclick="showPrivacyPolicy()">Privacy Policy</a> | 
+                <a href="#" onclick="showTerms()">Terms of Use</a> | 
+                <a href="sitemap.xml" target="_blank">Sitemap</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
